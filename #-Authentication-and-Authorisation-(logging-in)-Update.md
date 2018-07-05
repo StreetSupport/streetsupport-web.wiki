@@ -22,6 +22,10 @@ When a User comes to login, they will be redirected to the Auth0 login page, whe
 
 Existing Users will be migrated into Auth0, with a randomly generated password. On their first login attempt, they will need to reset their password. 
 
+#### Forgotten Passwords
+
+The 'forgotten password' is entirely managed by Auth0, hopefully reducing the manual support we need to provide to Users. Emails are sent via our SendGrid account.
+
 ### New Users
 
 #### Org Admins Registered Through the Website
