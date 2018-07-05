@@ -16,6 +16,10 @@ The site for [Manchester Homelessness Charter](https://charter.streetsupport.net
 
 The [administration site](https://admin.streetsupport.net) to manage information
 
-## [streetsupport-api](https://github.com/streetsupport/streetsupport-api) - (contact vince for access)
+## [streetsupport-app](https://github.com/streetsupport/streetsupport-app) 
 
-The API driving the three client interfaces above
+The Street Support mobile app
+
+## [streetsupport-api](https://github.com/streetsupport/streetsupport-api) 
+
+The API serving the client interfaces - contact Vince for access
