@@ -6,3 +6,4 @@ When a new city hub joins the Street Support Network, we need to do a few things
 * gather emergency help copy
 * create hub pages in streetsupport-web repo
 * add hub as a location in the blog
+* add new page for the location, using the hub-home-page template
