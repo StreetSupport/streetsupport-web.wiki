@@ -1,10 +1,8 @@
 When a new location joins the Street Support Network, we need to do a few things manually:
 
 * add location details to database
-  1) copy and paste an existing entry in the Cities collection, removing the _id field
-  2) select an arbitrary centre for the location
-  3) update the lat/long and postcode using that centre
-  4) rebuild the admin and web projects in travis-ci to pull down the new location info
+  1) add city via the admin portal
+  2) rebuild the admin and web projects in travis-ci to pull down the new location info
 * add user as an admin
 * get hub header illustration from alex
 * create new og image for new location
