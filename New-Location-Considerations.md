@@ -1,10 +1,13 @@
 When a new location joins the Street Support Network, we need to do a few things manually:
 
+Add the city to the database
+
 * add location details to database
   1) add city via the admin portal
   2) rebuild the admin project in travis-ci to pull down the new location info and allow admins to start adding services
 * add user as a city admin
 
+Create the location pages
 
 * get hub header illustration from alex
 * create new og image for new location
@@ -14,6 +17,7 @@ When a new location joins the Street Support Network, we need to do a few things
 * add hub as a location in the blog
 * add new empty page, using the template `hub-home-page`
 
+Publish to environment
 
 * set the city to public via the admin portal
 * push new location pages to github to trigger build
