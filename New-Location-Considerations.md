@@ -11,3 +11,5 @@ When a new location joins the Street Support Network, we need to do a few things
 * update the generated files in ```pages/{locationId}``` and ```partials/{locationId/```
 * add hub as a location in the blog
 * add new empty page, using the template `hub-home-page`
+* set the city to public via the admin portal
+* push new location pages to github to trigger build
